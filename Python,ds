@@ -1,0 +1,11 @@
+n=int(input("Enter the number of integers: "))
+numbers=[]
+for i in range(n):
+numbers.append(int(input("Enter an integer: ")))
+result=[]
+for i in numbers:
+if i>100:
+result.append('over')
+else:
+result.append(i)
+print(result)
