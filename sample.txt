@@ -1,0 +1,6 @@
+
+Python is a programming language.
+It is easy to learn.
+Python supports file handling.
+It is widely used in data science.
+Files can be read line by line.
